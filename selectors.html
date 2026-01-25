@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Selector Forms</title>
+
+    <style>
+        /* 1. Simple Selectors */
+
+        /* Element selector */
+        p {
+            color: blue;
+        }
+
+        /* ID selector */
+        #main {
+            background-color: lightyellow;
+            padding: 10px;
+        }
+
+        /* Class selector */
+        .highlight {
+            color: red;
+            font-weight: bold;
+        }
+
+        /* Group selector */
+        h1, h2 {
+            color: green;
+        }
+
+        /* Universal selector */
+        * {
+            font-family: Arial;
+        }
+
+        /* 2. Combinator Selectors */
+
+        /* Descendant selector */
+        div p {
+            font-style: italic;
+        }
+
+        /* Child selector */
+        div > h2 {
+            text-decoration: underline;
+        }
+
+        /* Adjacent sibling selector */
+        h1 + p {
+            background-color: lightgray;
+        }
+
+        /* General sibling selector */
+        h2 ~ p {
+            border: 1px solid black;
+        }
+
+        /* 3. Pseudo-class selector */
+        a:hover {
+            color: orange;
+        }
+
+        /* 4. Pseudo-element selector */
+        p::first-letter {
+            font-size: 24px;
+            color: purple;
+        }
+
+        /* 5. Attribute selector */
+        input[type="text"] {
+            border: 2px solid blue;
+        }
+    </style>
+</head>
+
+<body>
+
+<div id="main">
+    <h1>CSS Selector Forms</h1>
+    <p>This is a paragraph</p>
+
+    <h2>Simple Selectors</h2>
+    <p class="highlight">This is a class selector example</p>
+
+    <h2>Combinator Selectors</h2>
+    <p>Paragraph inside div</p>
+</div>
+
+<a href="#">Hover over this link</a><br><br>
+
+<input type="text" placeholder
